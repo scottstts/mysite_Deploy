@@ -161,6 +161,7 @@ Started as a jelly physics simulation demo which seemed well received, so I goof
 - [Atlas Ascendant](https://youtu.be/wF5aSE3hCQQ)
 - [Aethelgard](https://youtu.be/LFUHPW0yz6o)
 - [The Last Reverie](https://youtu.be/c7YQF0XwPfc)
+- [Ruby Sultanate](https://youtu.be/ECW3QMIfFT4)
 - [Roadside](https://youtu.be/NQuTxfM5uPw)
 - [Wave Runner](https://youtu.be/l9DRDeeOk8E)
 - [Dragon's Nest](https://youtu.be/5ZFdoK9JFSY)
@@ -176,6 +177,26 @@ Started as a jelly physics simulation demo which seemed well received, so I goof
 - [Fallen Titan](https://youtu.be/V3pfAfvDO0E)
 
 These are what I call "Three.js Quick Art", artistic scenes built in Three.js. There is no specific genre, no anthology, no theme, only beauty. What you see is what the inspiration brought at the moment.
+
+### Three.js Skills
+
+**Tagline:** Your agent just got schooled on awesome 3D web graphics.
+
+**Images:**
+
+![Three.js Skills — threejs skills](https://scottsun.io/content_imgs/threejs-skills.jpeg)
+
+This is not an app, but I am very proud of it. It is an Agent Skills pack for creating awesome 3D graphics in games and scenes.
+
+I love building beautiful and epic scenes with three.js but one thing I have learned repeatedly is agents SUCK at producing sophisticated graphics, at least not out of the box. So I scoured X and found some of the best looking open source three.js projects, and distilled them into this skill pack.
+
+Fundamentally, you cannot just provide a summary of what good graphics are like and expect the agent to produce them. The agent needs to see the exact implementation. That's what this skill pack aims to provide, the vocabulary of good and sophisticated graphics implementation. It's a skill pack with an attached example library to teach the agent not just what to do but also exactly how to do it.
+
+I will continue updating it as I see more awesome three.js projects. Install it and give your agent instant web 3D graphics superpower:
+
+`npx threejs-awesome-graphics-agent-skills@latest install --agent claude-code`
+
+- Link: https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills
 
 ### Liminal Dreams
 
@@ -323,26 +344,6 @@ There are great personal AI assistants out there I have no doubt, but for me it 
 
 - Link: https://github.com/scottstts/JARVIS.py
 
-### Three.js Skills
-
-**Tagline:** Your agent just got schooled on awesome 3D web graphics.
-
-**Images:**
-
-![Three.js Skills — threejs skills](https://scottsun.io/content_imgs/threejs-skills.jpeg)
-
-This is not an app, but I am very proud of it. It is an Agent Skills pack for creating awesome 3D graphics in games and scenes.
-
-I love building beautiful and epic scenes with three.js but one thing I have learned repeatedly is agents SUCK at producing sophisticated graphics, at least not out of the box. So I scoured X and found some of the best looking open source three.js projects, and distilled them into this skill pack.
-
-Fundamentally, you cannot just provide a summary of what good graphics are like and expect the agent to produce them. The agent needs to see the exact implementation. That's what this skill pack aims to provide, the vocabulary of good and sophisticated graphics implementation. It's a skill pack with an attached example library to teach the agent not just what to do but also exactly how to do it.
-
-I will continue updating it as I see more awesome three.js projects. Install it and give your agent instant web 3D graphics superpower:
-
-`npx threejs-awesome-graphics-agent-skills@latest install --agent codex`
-
-- Link: https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills
-
 ### Interstellar.three.js
 
 **Tagline:** My favorite film, my rendition.
@@ -386,7 +387,26 @@ Run locally as a CLI on local or public remote TS repos, or use the web version 
 
 - Link: https://tg.scottsun.io
 
+### Voxelit
+
+**Tagline:** Voxel scene to code.
+
+**Images:**
+
+![Voxelit — voxelit1](https://scottsun.io/content_imgs/voxelit1.jpeg)
+![Voxelit — voxelit2](https://scottsun.io/content_imgs/voxelit2.jpeg)
+
+Voxelit is a Blender-like tiny voxel 3D editor.
+
+You can build complex Minecraft-style scenes here, apply procedural and texture shaders, add and adjust lighting, and finally export your scene as is in HTML or TSX.
+
+Have fun building it, and enjoy the convenience using it.
+
+- Link: https://vx.scottsun.io
+
 ### LearnTube
+
+**Status:** Sunset
 
 **Tagline:** Video to insights in seconds.
 
@@ -409,25 +429,6 @@ Too many long-form podcasts and interviews and no time to watch? Just copy the v
 - Share the report with anyone with a URL or save it as a PDF
 
 TL;DW (Too Long; Don't Watch) summaries or in-depth explorations, all in seconds.
-
-- Link: https://learntube.scottsun.io
-
-### Voxelit
-
-**Tagline:** Voxel scene to code.
-
-**Images:**
-
-![Voxelit — voxelit1](https://scottsun.io/content_imgs/voxelit1.jpeg)
-![Voxelit — voxelit2](https://scottsun.io/content_imgs/voxelit2.jpeg)
-
-Voxelit is a Blender-like tiny voxel 3D editor.
-
-You can build complex Minecraft-style scenes here, apply procedural and texture shaders, add and adjust lighting, and finally export your scene as is in HTML or TSX.
-
-Have fun building it, and enjoy the convenience using it.
-
-- Link: https://vx.scottsun.io
 
 ### IngreLab
 
