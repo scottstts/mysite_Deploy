@@ -180,25 +180,41 @@ I later introduced another member to the Jelly Baby game, the big fat fish (大�
 
 These are what I call "Three.js Quick Art", artistic scenes built in Three.js. There is no specific genre, no anthology, no theme, only beauty. What you see is what the inspiration brought at the moment.
 
-### Three.js Skills
+### Three.js Awesome Grapics Agent Skills
 
 **Tagline:** Your agent just got schooled on awesome 3D web graphics.
 
 **Images:**
 
-![Three.js Skills — threejs skills](https://scottsun.io/content_imgs/threejs-skills.jpeg)
+![Three.js Awesome Grapics Agent Skills — threejs skills](https://scottsun.io/content_imgs/threejs-skills.jpeg)
 
-This is not an app, but I am very proud of it. It is an Agent Skills pack for creating awesome 3D graphics in games and scenes.
+This is an Agent Skills pack I made for creating awesome web 3D graphics.
 
-I love building beautiful and epic scenes with three.js but one thing I have learned repeatedly is agents SUCK at producing sophisticated graphics, at least not out of the box. So I scoured X and found some of the best looking open source three.js projects, and distilled them into this skill pack.
+The frontier models are already very good at 3D design, but it takes good references, the ability to adhere to said references, iterations, inspections, and audits to achieve truly phenomenal graphics, which this skill pack teaches the agent.
 
-Fundamentally, you cannot just provide a summary of what good graphics are like and expect the agent to produce them. The agent needs to see the exact implementation. That's what this skill pack aims to provide, the vocabulary of good and sophisticated graphics implementation. It's a skill pack with an attached example library to teach the agent not just what to do but also exactly how to do it.
-
-I will continue updating it as I see more awesome three.js projects. Install it and give your agent instant web 3D graphics superpower:
+It also helps if the agent can see the exact examples of good graphics. That's another focus of this skill pack, the vocabulary of sophisticated graphics implementations. It's a skill pack with an attached example library to teach the agent not just what to do but also exactly how to do it.
 
 `npx threejs-awesome-graphics-agent-skills@latest install --agent claude-code`
 
 - Link: https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills
+
+### NeDO Web Sim
+
+**Tagline:** Your friendly neighborhood sim.
+
+**Images:**
+
+![NeDO Web Sim — nedo web sim](https://scottsun.io/content_imgs/nedo-web-sim.jpeg)
+
+Neural Deformable Optimizer (NeDO) came from an Nvidia research. The idea is to use a neural network to approximate the numerical algorithm used in physical deformation simulations.
+
+NeDO Web Sim is based on the upstream research and trained model weights. Both the model inference and simulation solvers run natively on WebGPU via compute shaders.
+
+It provides a convenient real-time deformation simulation API directly compatible with Three.js/WebGPU/WebGL projects, a drop-in solution for web stack deformation simulation.
+
+`npm i nedo-web-sim`
+
+- Link: https://github.com/scottstts/NeDO-Web-Sim
 
 ### Liminal Dreams
 
@@ -226,7 +242,7 @@ I had a dream, a summer festival lost at sea, a lonely train touched by sunlight
 
 - Link: https://pondline.scottsun.io
 
-### Elysium
+### Elysium Mars Park
 
 **Tagline:** Weary traveler, visit the first park on Mars.
 
@@ -238,7 +254,7 @@ Step off the tram into the first park on another world. Under a 260-metre glass 
 
 - Link: https://mars.scottsun.io
 
-### Pearl
+### Pearl Sea Park
 
 **Tagline:** One golden afternoon under the sea just for you.
 
@@ -346,7 +362,7 @@ There are great personal AI assistants out there I have no doubt, but for me it 
 
 - Link: https://github.com/scottstts/JARVIS.py
 
-### Interstellar.three.js
+### Interstellar.Three.js
 
 **Tagline:** My favorite film, my rendition.
 
@@ -418,10 +434,6 @@ Have fun building it, and enjoy the convenience using it.
 ![LearnTube — learntube2](https://scottsun.io/content_imgs/learntube2.jpeg)
 ![LearnTube — learntube3](https://scottsun.io/content_imgs/learntube3.jpeg)
 
-**Videos:**
-
-- [Use LearnTube | Video to insights to seconds](https://youtu.be/vj1on8ByEmg)
-
 Too many long-form podcasts and interviews and no time to watch? Just copy the video link, and LearnTube lays insights bare in seconds.
 
 - A report on the video exploring content
@@ -442,10 +454,6 @@ TL;DW (Too Long; Don't Watch) summaries or in-depth explorations, all in seconds
 
 ![IngreLab — ingrelab product](https://scottsun.io/content_imgs/ingrelab_product.jpeg)
 ![IngreLab — ingrelab ingredients](https://scottsun.io/content_imgs/ingrelab_ingredients.jpeg)
-
-**Videos:**
-
-- [IngreLab](https://youtu.be/lyOfGwCf9XA)
 
 These days we rarely know what is in our food. High sugar, high inflammatory, ultra-processed food has taken up a huge portion of our daily food intake.
 
