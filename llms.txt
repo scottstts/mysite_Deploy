@@ -686,7 +686,7 @@ It's remarkable if you think about it. A little seed of progress that turned out
 
 But it's more than that. For those who are constantly curious, and those who always want to build stuff and push limits, AI is the best thing ever. You'd have several genius level assistants at your beck and call 24/7, augmenting you non stop. Having AI like a suit of armor around your brain is immense freedom, freedom from ignorance, from helplessness, and from limits.
 
-### Good Old Learning and Fun (Dec. 2025 onward)
+### Good Old Learning and Fun (Dec. 2025)
 
 **Images:**
 
@@ -705,6 +705,18 @@ I'm back to that good old learning and fun projects. Training a diffusion langua
 Here's another project where I put two LLMs in a pvp shooting game to compete as opposing teams. Open model vs. proprietary model, who will win? [Repo Here](https://github.com/scottstts/LMCS/).
 
 Of course not all projects pan out, at least not as fully expected. I had the idea of scanning my surrounding environments and turning them into an integral 3D Gaussian Splats scene that I can fully navigate and explore. I first tried the approach of training splats from scratch using depth initialization and depth supervised training. This turned out to be extremely slow and produced low quality splats. I then turn to a new approach: the Sharp-ML model to do image -> splats inference directly and find a mathematical way to merge them together. This improved the speed and quality a lot, but still not ideal. Without more learning and in-depth expertise, I decided not to go any further for now. Maybe I'll pick it up another day. [Repo Here](https://github.com/scottstts/Dream-Brush).
+
+### Creative Engineering (Jul. 2026 onward)
+
+**Images:**
+
+![Creative Engineering — creative engineering](https://scottsun.io/content_imgs/creative-engineering.jpeg)
+
+Feels like my whole journey took me here. Learning AI allowed me to have a deeper understanding of how it works and how to use agents; learning Blender, Unity, Unreal Engine, and Three.js allowed me to get into creative 3D and game dev; and building cool stuff along the way allowed me to understand software development and engineering. Now I have found something I truly love, creative engineering.
+
+AI can now help you build your wildest dreams into 3D virtual reality, and the capabilities double every 3 months. For me, it is like another dimension opened up, a whole new world where I can design it however I want. I think this is the next platform where video games, virtual experiences, and the digital world coexist alongside the real world. It's almost like the Oasis from Ready Player One.
+
+In a post-AGI world, engineering requires creativity and taste, and I cannot wait for it.
 
 ---
 
