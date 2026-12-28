@@ -1,4 +1,8 @@
-const a=[{id:"stormwatch",title:"Stormwatch",tagline:"Hope and home.",description:`On the top deck of Stormwatch, you can cover the whole of Orsa with your thumb. It’s the little white moon on the end of a brass arm.<br><br>
+const a=[{id:"mystique",title:"Mystique",tagline:"The house under glass.",description:`You find yourself in a house of mystique that seems to be at the crossing of the cosmos. Time and space bend at its command. Upon searching and exploring, you realize this place doesn't follow the laws of physics.<br><br>
+  
+    Intoxicated by this wonder, you are trapped in a place you don't wish to leave. You want to see it all, the entirety of the universe's secrets.<br><br>
+  
+    Alas, reality beckons.`,videos:[{videoId:"kgHz8m-5JF0",title:"Mystique - The House Under Glass | Play in Browser"}],link:"https://mystique.scottsun.io",showLink:!0},{id:"stormwatch",title:"Stormwatch",tagline:"Hope and home.",description:`On the top deck of Stormwatch, you can cover the whole of Orsa with your thumb. It’s the little white moon on the end of a brass arm.<br><br>
 
     Light years away from home, this giant machine is now home. Stormwatch is the only thing between you and a cold and harsh moon that's ready to kill with hypothermia. At least you're not truly alone. The four of you have formed a bond deeper than family.<br><br>
 

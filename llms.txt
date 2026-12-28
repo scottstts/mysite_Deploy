@@ -33,21 +33,22 @@ I like to dream, and I like to make that dream appear before my eyes. Making gam
 
 **Videos:**
 
-- [Build Dreams — Video 1](https://youtu.be/GPqgl2S5K8c)
-- [Build Dreams — Video 2](https://youtu.be/82HGNk7sl5o)
-- [Build Dreams — Video 3](https://youtu.be/ia5bRPx0Dx8)
-- [Build Dreams — Video 4](https://youtu.be/JM_Mkit1GbQ)
-- [Build Dreams — Video 5](https://youtu.be/ifYoizzyrvw)
-- [Build Dreams — Video 6](https://youtu.be/Y933IFu1yCY)
-- [Build Dreams — Video 7](https://youtu.be/ZglqdqyrCR0)
-- [Build Dreams — Video 8](https://youtu.be/o0zF-6ROo8Q)
-- [Build Dreams — Video 9](https://youtu.be/yPCPjXuyYKE)
-- [Build Dreams — Video 10](https://youtu.be/y__LLY_c_tk)
-- [Build Dreams — Video 11](https://youtu.be/cEUb4ZKaevk)
-- [Build Dreams — Video 12](https://youtu.be/CyIb1XJU9SQ)
-- [Build Dreams — Video 13](https://youtu.be/-i1vPXEoNXg)
-- [Build Dreams — Video 14](https://youtu.be/kmueNuoSMaI)
-- [Build Dreams — Video 15](https://youtu.be/o_USermt690)
+- [Build Dreams — Video 1](https://youtu.be/kgHz8m-5JF0)
+- [Build Dreams — Video 2](https://youtu.be/GPqgl2S5K8c)
+- [Build Dreams — Video 3](https://youtu.be/82HGNk7sl5o)
+- [Build Dreams — Video 4](https://youtu.be/ia5bRPx0Dx8)
+- [Build Dreams — Video 5](https://youtu.be/JM_Mkit1GbQ)
+- [Build Dreams — Video 6](https://youtu.be/ifYoizzyrvw)
+- [Build Dreams — Video 7](https://youtu.be/Y933IFu1yCY)
+- [Build Dreams — Video 8](https://youtu.be/ZglqdqyrCR0)
+- [Build Dreams — Video 9](https://youtu.be/o0zF-6ROo8Q)
+- [Build Dreams — Video 10](https://youtu.be/yPCPjXuyYKE)
+- [Build Dreams — Video 11](https://youtu.be/y__LLY_c_tk)
+- [Build Dreams — Video 12](https://youtu.be/cEUb4ZKaevk)
+- [Build Dreams — Video 13](https://youtu.be/CyIb1XJU9SQ)
+- [Build Dreams — Video 14](https://youtu.be/-i1vPXEoNXg)
+- [Build Dreams — Video 15](https://youtu.be/kmueNuoSMaI)
+- [Build Dreams — Video 16](https://youtu.be/o_USermt690)
 
 #### Find me on
 
@@ -60,6 +61,22 @@ I like to dream, and I like to make that dream appear before my eyes. Making gam
 ---
 
 ## Portfolio
+
+### Mystique
+
+**Tagline:** The house under glass.
+
+**Videos:**
+
+- [Mystique - The House Under Glass | Play in Browser](https://youtu.be/kgHz8m-5JF0)
+
+You find yourself in a house of mystique that seems to be at the crossing of the cosmos. Time and space bend at its command. Upon searching and exploring, you realize this place doesn't follow the laws of physics.
+
+Intoxicated by this wonder, you are trapped in a place you don't wish to leave. You want to see it all, the entirety of the universe's secrets.
+
+Alas, reality beckons.
+
+- Link: https://mystique.scottsun.io
 
 ### Stormwatch
 
