@@ -1,4 +1,4 @@
-import{e,l as h}from"./index-DKH-hk44.js";import{i as d,a as c,c as m}from"./ending-BnqK29dC.js";import{c as p}from"./paragraphs-BCHxmwyn.js";import"./safehtml-DUDNtr_r.js";const u=[{id:"elon",name:"Elon Musk",description:`<span class="font-semibold text-yellow-200">I would pick flawed authenticity over faked perfection any day.</span><br><br>
+import{e,l as h}from"./index-CD_fjLSc.js";import{i as d,a as c,c as m}from"./ending-BHVexFKa.js";import{c as p}from"./paragraphs-B1izBN0a.js";import"./safehtml-C_3HoB-5.js";const u=[{id:"elon",name:"Elon Musk",description:`<span class="font-semibold text-yellow-200">I would pick flawed authenticity over faked perfection any day.</span><br><br>
 
 To borrow the ending of the <span class="font-semibold italic">Elon Musk</span> biography by Walter Isaacson, "<span class="italic">They can be reckless, cringeworthy, sometimes even toxic. They can also be crazy. Crazy enough to think they can change the world.</span>"<br><br>
 

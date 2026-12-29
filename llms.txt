@@ -33,18 +33,18 @@ I like to dream, and I like to make that dream appear before my eyes. Making gam
 
 **Videos:**
 
-- [Build Dreams — Video 1](https://youtu.be/kgHz8m-5JF0)
+- [Build Dreams — Video 1](https://youtu.be/ia5bRPx0Dx8)
 - [Build Dreams — Video 2](https://youtu.be/GPqgl2S5K8c)
 - [Build Dreams — Video 3](https://youtu.be/82HGNk7sl5o)
-- [Build Dreams — Video 4](https://youtu.be/ia5bRPx0Dx8)
+- [Build Dreams — Video 4](https://youtu.be/Y933IFu1yCY)
 - [Build Dreams — Video 5](https://youtu.be/JM_Mkit1GbQ)
-- [Build Dreams — Video 6](https://youtu.be/ifYoizzyrvw)
-- [Build Dreams — Video 7](https://youtu.be/Y933IFu1yCY)
-- [Build Dreams — Video 8](https://youtu.be/ZglqdqyrCR0)
-- [Build Dreams — Video 9](https://youtu.be/o0zF-6ROo8Q)
-- [Build Dreams — Video 10](https://youtu.be/yPCPjXuyYKE)
-- [Build Dreams — Video 11](https://youtu.be/y__LLY_c_tk)
-- [Build Dreams — Video 12](https://youtu.be/cEUb4ZKaevk)
+- [Build Dreams — Video 6](https://youtu.be/kgHz8m-5JF0)
+- [Build Dreams — Video 7](https://youtu.be/ifYoizzyrvw)
+- [Build Dreams — Video 8](https://youtu.be/o0zF-6ROo8Q)
+- [Build Dreams — Video 9](https://youtu.be/yPCPjXuyYKE)
+- [Build Dreams — Video 10](https://youtu.be/y__LLY_c_tk)
+- [Build Dreams — Video 11](https://youtu.be/cEUb4ZKaevk)
+- [Build Dreams — Video 12](https://youtu.be/ZglqdqyrCR0)
 - [Build Dreams — Video 13](https://youtu.be/CyIb1XJU9SQ)
 - [Build Dreams — Video 14](https://youtu.be/-i1vPXEoNXg)
 - [Build Dreams — Video 15](https://youtu.be/kmueNuoSMaI)
@@ -62,22 +62,6 @@ I like to dream, and I like to make that dream appear before my eyes. Making gam
 
 ## Portfolio
 
-### Mystique
-
-**Tagline:** The house under glass.
-
-**Videos:**
-
-- [Mystique - The House Under Glass | Play in Browser](https://youtu.be/kgHz8m-5JF0)
-
-You find yourself in a house of mystique that seems to be at the crossing of the cosmos. Time and space bend at its command. Upon searching and exploring, you realize this place doesn't follow the laws of physics.
-
-Intoxicated by this wonder, you are trapped in a place you don't wish to leave. You want to see it all, the entirety of the universe's secrets.
-
-Alas, reality beckons.
-
-- Link: https://mystique.scottsun.io
-
 ### Stormwatch
 
 **Tagline:** Hope and home.
@@ -90,11 +74,27 @@ Alas, reality beckons.
 
 On the top deck of Stormwatch, you can cover the whole of Orsa with your thumb. It's the little white moon on the end of a brass arm.
 
-Light years away from home, this giant machine is now home. Stormwatch is the only thing between you and a cold and harsh moon that's ready to kill with hypothermia. At least you're not truly alone. The four of you have formed a bond deeper than family.
+Light years away from home, this giant machine is now home. Stormwatch is the only thing between you and a harsh and lonely moon. Well, at least you're not alone.
 
 Over time, you start to enjoy the howling storm and the occasional quietness. A good place to contemplate life, meaning, and the universe.
 
 - Link: https://stormwatch.scottsun.io
+
+### Exponential
+
+**Tagline:** The journey, not the destination.
+
+**Videos:**
+
+- [Exponential, A Virtual Spaceship Experience](https://youtu.be/Y933IFu1yCY)
+
+A cozy, surreal, and immersive virtual spaceship experience.
+
+You wake to amber light and the quiet engine hum. Outside the curved window, a pale crescent hangs motionless over a field of distant stars. Inside, the linen on your berth is still warm, green leaves lean softly over the console sill.
+
+The journey has been so long, you have forgotten when and how it started. Drifting in infinite space, no destination, only good views and warm memories.
+
+- Link: https://exponential.scottsun.io
 
 ### Dracarys
 
@@ -106,11 +106,27 @@ Over time, you start to enjoy the howling storm and the occasional quietness. A 
 
 "Dracarys."
 
-That was the last word anyone heard before the paradise city turned into a living inferno. You are the formidable majestic dragon just woken up from your long sleep. The city is your conquest.
+That was the last word anyone heard before the paradise city turned into a living inferno. You are the formidable and majestic dragon that just woken up from your long sleep. The city is your conquest.
 
 Burn it all.
 
 - Link: https://dracarys.scottsun.io
+
+### Mystique
+
+**Tagline:** The house under glass.
+
+**Videos:**
+
+- [Mystique - The House Under Glass | Play in Browser](https://youtu.be/kgHz8m-5JF0)
+
+You find yourself in a house of mystique that seems to be at the crossing of the cosmos. Time and space bend at its command. Upon searching and exploring, you realize this place doesn't follow the laws of physics.
+
+You are trapped in a place you don't wish to leave. You want to see it all, the entirety of the universe's secrets.
+
+Alas, reality beckons.
+
+- Link: https://mystique.scottsun.io
 
 ### Maple's World
 
@@ -122,85 +138,13 @@ Burn it all.
 
 Say hello to Maple, she is a golden retriever. Her cozy home has plenty of food, water, and a soft bed for a little siesta.
 
-The outside is a futuristic city with a touch of Doric architecture. It's perfectly safe, the only cars here are flying. She likes to meet her old friends, the seagulls, and together share the warm sunshine and refreshing breeze.
+The outside is a futuristic city with a touch of Doric vibe. It's perfectly safe, the only cars here are flying. She likes to meet her old friends, the seagulls, and together share the warm sunshine and refreshing breeze.
 
 - Link: https://maple.scottsun.io
 
-### Exponential
-
-**Tagline:** A place you call home.
-
-**Videos:**
-
-- [Exponential, A Virtual Spaceship Experience](https://youtu.be/Y933IFu1yCY)
-
-This is a cozy, surreal, and immersive virtual spaceship experience.
-
-You wake to amber light and the quiet engine hum. Outside the curved viewport, a pale crescent hangs motionless over a field of distant stars. Inside, the linen on your berth is still warm, green leaves lean softly over the console sill.
-
-The journey has been so long, you have forgotten when and how it started. This place is now home, drifting in infinite space, no destination, only good views and warm memories.
-
-- Link: https://exponential.scottsun.io
-
-### Dyson City
-
-**Tagline:** Face the lonely star.
-
-**Videos:**
-
-- [Intro - Dyson City](https://youtu.be/sH4emb3Sff8)
-- [The Player - Dyson City](https://youtu.be/ZglqdqyrCR0)
-- [The Terminal - Dyson City](https://youtu.be/B3BaLHv6qqM)
-- [Open House - Dyson City](https://youtu.be/Y2psQc6GEb0)
-- [Greetings - Dyson City](https://youtu.be/hXg9sHQ2UM0)
-- [Grand Tour - Dyson City](https://youtu.be/gtTrVRHT4yM)
-
-In the year 2127, humanity created its first Dyson sphere around Alpha Centauri A, a 2 million kilometer diameter structure, and started the "Astro-Industrial Era." On the inner side of this lonely structure is a small city called Dyson City for research purposes. You have been elected to be the lone guardian of this city.
-
-You have your own estate in Dyson City, and you've chosen to make it a Victorian style manor. The rest of the city is a 200 acre golden scientific-industrial compound.
-
-You have your own AI called Aurelia to guide you in this city. A fleet of research spacecraft come in every 30s for data backup and refueling.
-
-Now you're in charge.
-
-- Link: https://dyson.scottsun.io
-
-### Transformer
-
-**Tagline:** A mechanical treat, satisfying combat.
-
-**Videos:**
-
-- [Roadster - Transformer](https://youtu.be/-i1vPXEoNXg)
-- [Impala - Transformer](https://youtu.be/kmueNuoSMaI)
-- [Welcome to Citadel - Transformer](https://youtu.be/cGycngNkiZw)
-- [Transformer](https://youtu.be/fX2OLoBESqE)
-- [The Bat - Transformer](https://youtu.be/hp4hpxQWYDo)
-
-My first time attempting to make a game that is actually satisfying to play, usually I am more about chill experiences.
-
-It started as a test to see Opus 5.5's capabilities, and it quickly escalated into full game development, modeling, VFX, SFX, rigging, animation, direct, art design, and storytelling, all with the help of Opus 5.5. I always say making a game can be more addictive than playing a game, it is undoubtedly true.
-
-- Link: https://transformer.scottsun.io
-
-### Jelly Baby
-
-**Tagline:** Gelatinous fun.
-
-**Videos:**
-
-- [Meet the big fat fish](https://youtu.be/87m5ST5BgCE)
-- [Meet the Jelly Baby](https://youtu.be/CyIb1XJU9SQ)
-
-Started as a jelly physics simulation demo which seemed well received, so I goofed off and made this Jelly Baby game with the same physics engine and softbody kernel.
-
-I later introduced another member to the Jelly Baby game, the big fat fish (大肥鱼), the unofficial DeepSeek mascot. More cuteness, less transparency, the same amount of gelatinous fun.
-
-- Link: https://jelly.scottsun.io
-
 ### Three.js Quick Art
 
-**Tagline:** Whatever inspiration strikes at the moment.
+**Tagline:** Whatever inspiration struck at the moment.
 
 **Videos:**
 
@@ -245,7 +189,63 @@ I later introduced another member to the Jelly Baby game, the big fat fish (大�
 - [Sink Village](https://youtu.be/ZLXoi_Px9gU)
 - [Fallen Titan](https://youtu.be/V3pfAfvDO0E)
 
-These are what I call "Three.js Quick Art", artistic scenes built in Three.js. There is no specific genre, no anthology, no theme, only beauty. What you see is what the inspiration brought at the moment.
+These are what I call "Three.js Quick Art", artistic scenes built in Three.js. There is no specific genre, no anthology, no theme, only beauty. What you see is what the inspiration struck at the moment.
+
+### Dyson City
+
+**Tagline:** Face the lonely star.
+
+**Videos:**
+
+- [Intro - Dyson City](https://youtu.be/sH4emb3Sff8)
+- [The Player - Dyson City](https://youtu.be/ZglqdqyrCR0)
+- [The Terminal - Dyson City](https://youtu.be/B3BaLHv6qqM)
+- [Open House - Dyson City](https://youtu.be/Y2psQc6GEb0)
+- [Greetings - Dyson City](https://youtu.be/hXg9sHQ2UM0)
+- [Grand Tour - Dyson City](https://youtu.be/gtTrVRHT4yM)
+
+In the year 2127, humanity created its first Dyson sphere around Alpha Centauri A, a 2 million kilometer diameter structure, and started the "Astro-Industrial Era." On the inner side of this lonely structure is a small city called Dyson City for research purposes. You have been elected to be the lone guardian of this city.
+
+You have your own estate in Dyson City, and you've chosen to make it a Victorian style manor. The rest of the city is a 200 acre golden scientific-industrial compound.
+
+You have your own AI called Aurelia to guide you in this city. A fleet of research spacecraft come in every 30s for data backup and refueling.
+
+Now you're in charge.
+
+- Link: https://dyson.scottsun.io
+
+### Transformer
+
+**Tagline:** A mechanical treat, satisfying combat.
+
+**Videos:**
+
+- [Roadster - Transformer](https://youtu.be/-i1vPXEoNXg)
+- [Impala - Transformer](https://youtu.be/kmueNuoSMaI)
+- [Welcome to Citadel - Transformer](https://youtu.be/cGycngNkiZw)
+- [Transformer](https://youtu.be/fX2OLoBESqE)
+- [The Bat - Transformer](https://youtu.be/hp4hpxQWYDo)
+
+My first time attempting to make a game that is actually satisfying to play, usually I am more about chill experiences.
+
+It started as a test to see how far I could push it, and it quickly escalated into full game development, modeling, VFX, SFX, rigging, animation, direct, art design, and storytelling. I always say making a game can be more addictive than playing a game, it is undoubtedly true.
+
+- Link: https://transformer.scottsun.io
+
+### Jelly Baby
+
+**Tagline:** Gelatinous fun.
+
+**Videos:**
+
+- [Meet the big fat fish](https://youtu.be/87m5ST5BgCE)
+- [Meet the Jelly Baby](https://youtu.be/CyIb1XJU9SQ)
+
+Started as a jelly physics simulation demo which seemed well received, so I goofed off and made this Jelly Baby game with the same physics engine and softbody kernel.
+
+I later introduced another member to the Jelly Baby game, the big fat fish (大肥鱼), the unofficial DeepSeek mascot. More cuteness, less transparency, the same amount of gelatinous fun.
+
+- Link: https://jelly.scottsun.io
 
 ### Three.js Awesome Grapics Agent Skills
 
@@ -257,9 +257,7 @@ These are what I call "Three.js Quick Art", artistic scenes built in Three.js. T
 
 This is an Agent Skills pack I made for creating awesome web 3D graphics.
 
-The frontier models are already very good at 3D design, but it takes good references, the ability to adhere to said references, iterations, inspections, and audits to achieve truly phenomenal graphics, which this skill pack teaches the agent.
-
-It also helps if the agent can see the exact examples of good graphics. That's another focus of this skill pack, the vocabulary of sophisticated graphics implementations. It's a skill pack with an attached example library to teach the agent not just what to do but also exactly how to do it.
+The frontier models are already very good at 3D design and are getting increasingly better, but it still requires robust workflow guidance, direction, references, iterations, inspections, and audits to achieve truly phenomenal graphics, which this skill pack aims to achieve.
 
 `npx threejs-awesome-graphics-agent-skills@latest install --agent claude-code`
 
@@ -317,7 +315,9 @@ I had a dream, a summer festival lost at sea, a lonely train touched by sunlight
 
 - [Elysium - First Park on Mars](https://youtu.be/B2Xy8GQSX8o)
 
-Step off the tram into the first park on another world. Under a 260-metre glass dome on the Elysium Planitia flats, five hectares of paved plaza, working farm and quiet terrace sit inside a ring of red mountains you can see from anywhere in it — a whole small town's worth of place, rendered in real time and walked in first person at true Martian gravity. Every rivet of it is generated by code: the gridshell overhead, the regolith underfoot, the lettuce on the greenhouse benches, the dust the washer robot has not reached yet. There are no menus, no meters and no monsters. There is a low frozen sun, a tram that comes round every few minutes, and a planet on the other side of the glass.
+Step off the tram into the first park on another world. Under a 260-metre glass dome on the Elysium Planitia flats, five hectares of paved plaza, working farm and quiet terrace sit inside a ring of red mountains you can see from anywhere in it, a whole small town's worth of place, rendered in real time and walked in first person at true Martian gravity.
+
+Every rivet of it is generated by code: the gridshell overhead, the regolith underfoot, the lettuce on the greenhouse benches, the dust the washer robot has not reached yet. There are no menus, no meters and no monsters. There is a low frozen sun, a tram that comes round every few minutes, and a planet on the other side of the glass.
 
 - Link: https://mars.scottsun.io
 
@@ -330,9 +330,9 @@ Step off the tram into the first park on another world. Under a 260-metre glass 
 - [The Pearl - Underwater Sea Park](https://youtu.be/WGHcX-HHC8M)
 - [The Pearl - Wild Life](https://youtu.be/4Jf9Q0sxUqg)
 
-For one golden day, you are the only guest in the most beautiful place humans ever built — and they built it at the bottom of the sea.
+For one golden day, you are the only guest in the most beautiful place humans ever built, and they built it at the bottom of the sea.
 
-Descend past the waterline and step onto the sunlit reef where a visionary founder raised a Belle Époque wonderland of glass domes, brass filigree, and white marble. Here the sea behaves like air — you simply walk the boulevards while rays and turtles drift overhead and light shafts rake across the mosaic. No crowds, no clocks, no fail states: you hold Golden Ticket No. 1, and the whole park is turning, chiming, and glittering just for you. Roam it, ride it, and let it surprise you.
+Descend past the waterline and step onto the sunlit reef where a visionary founder raised a Belle Époque wonderland of glass domes, brass filigree, and white marble. Here the sea behaves like air. You simply walk the boulevards while rays and turtles drift overhead and light shafts rake across the mosaic. No crowds, no clocks, no fail states: you hold Golden Ticket No. 1, and the whole park is turning, chiming, and glittering just for you. Roam it, ride it, and let it surprise you.
 
 - Link: https://pearl.scottsun.io
 
