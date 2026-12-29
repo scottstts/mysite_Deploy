@@ -259,7 +259,7 @@ This is an Agent Skills pack I made for creating awesome web 3D graphics.
 
 The frontier models are already very good at 3D design and are getting increasingly better, but it still requires robust workflow guidance, direction, references, iterations, inspections, and audits to achieve truly phenomenal graphics, which this skill pack aims to achieve.
 
-`npx threejs-awesome-graphics-agent-skills@latest install --agent claude-code`
+`npx threejs-awesome-graphics-agent-skills@latest install --agent codex`
 
 - Link: https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills
 

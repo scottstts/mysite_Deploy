@@ -30,7 +30,7 @@ const a=[{id:"stormwatch",title:"Stormwatch",tagline:"Hope and home.",descriptio
 
     The frontier models are already very good at 3D design and are getting increasingly better, but it still requires robust workflow guidance, direction, references, iterations, inspections, and audits to achieve truly phenomenal graphics, which this skill pack aims to achieve.<br><br>
 
-    <span class="cmd-text">npx threejs-awesome-graphics-agent-skills@latest install --agent claude-code</span>`,images:["threejs-skills.jpeg"],link:"https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills",showLink:!0},{id:"nedo-web-sim",title:"NeDO Web Sim",tagline:"Your friendly neighborhood sim.",description:`Neural Deformable Optimizer (NeDO) came from an Nvidia research. The idea is to use a neural network to approximate the numerical algorithm used in physical deformation simulations.<br><br>
+    <span class="cmd-text">npx threejs-awesome-graphics-agent-skills@latest install --agent codex</span>`,images:["threejs-skills.jpeg"],link:"https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills",showLink:!0},{id:"nedo-web-sim",title:"NeDO Web Sim",tagline:"Your friendly neighborhood sim.",description:`Neural Deformable Optimizer (NeDO) came from an Nvidia research. The idea is to use a neural network to approximate the numerical algorithm used in physical deformation simulations.<br><br>
 
     NeDO Web Sim is based on the upstream research and trained model weights. Both the model inference and simulation solvers run natively on WebGPU via compute shaders.<br><br>
 
